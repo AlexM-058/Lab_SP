@@ -17,7 +17,7 @@ public class User {
     private String username;
 
     @OneToMany(mappedBy = "owner", orphanRemoval = true)
-    private List<Cars> cars = new ArrayList<>();
+    private List<Car> cars = new ArrayList<>();
 
     public String getEmail() {
         return email;
@@ -38,11 +38,11 @@ public class User {
 
     private String password;
 
-    public List<Cars> getCars() {
+    public List<Car> getCars() {
         return cars;
     }
 
-    public void setCars(List<Cars> cars) {
+    public void setCars(List<Car> cars) {
         this.cars = cars;
     }
 

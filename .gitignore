@@ -41,3 +41,8 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+### Node (nefolosit de aplicatie) ###
+node_modules/
+package.json
+package-lock.json
+tmp/

@@ -1,4 +1,4 @@
-﻿<header data-bs-theme="dark">
+<header data-bs-theme="dark">
     <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
         <div class="container-fluid">
             <a class="navbar-brand" href="${pageContext.request.contextPath}">Parking Lot</a>
@@ -15,7 +15,7 @@ eq '/about.jsp' ? ' active' : ''}" aria-current="page" href="${pageContext.reque
                         <a class="nav-link ${activePage eq 'Cars' ? 'active' : ''}"${activePage eq 'Cars' ? ' aria-current="page"' : ''} href="${pageContext.request.contextPath}/Cars">Cars</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                        <a class="nav-link ${activePage eq 'Users' ? 'active' : ''}"${activePage eq 'Users' ? ' aria-current="page"' : ''} href="${pageContext.request.contextPath}/Users">Users</a>
                     </li>
                 </ul>
                 <ul class="navbar-nav">

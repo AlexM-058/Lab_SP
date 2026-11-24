@@ -19,5 +19,6 @@
 <footer class="container text-center mt-5">
     <p>&copy; 2026 Alex</p>
 </footer>
+<script src="${pageContext.request.contextPath}/scripts/form-validation.js"></script>
 </body>
 </html>

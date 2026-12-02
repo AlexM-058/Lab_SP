@@ -12,10 +12,12 @@
 eq '/about.jsp' ? ' active' : ''}" aria-current="page" href="${pageContext.request.contextPath}/about.jsp">About</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link ${activePage eq 'Cars' ? 'active' : ''}"${activePage eq 'Cars' ? ' aria-current="page"' : ''} href="${pageContext.request.contextPath}/Cars">Cars</a>
+                        <a class="nav-link ${activePage eq 'Cars' ? 'active' : ''}"${activePage eq 'Cars' ? ' aria-current="page"' : ''}
+                           href="${pageContext.request.contextPath}/Cars">Cars</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link ${activePage eq 'Users' ? 'active' : ''}"${activePage eq 'Users' ? ' aria-current="page"' : ''} href="${pageContext.request.contextPath}/Users">Users</a>
+                        <a class="nav-link ${activePage eq 'Users' ? 'active' : ''}"${activePage eq 'Users' ? ' aria-current="page"' : ''}
+                           href="${pageContext.request.contextPath}/Users">Users</a>
                     </li>
                 </ul>
                 <ul class="navbar-nav">

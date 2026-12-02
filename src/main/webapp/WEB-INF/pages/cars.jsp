@@ -6,9 +6,6 @@
     <a class="btn btn-primary btn-lg"
        href="${pageContext.request.contextPath}/AddCar">Add Car</a>
 
-    <c:if test="${not empty error}">
-        <div class="alert alert-danger" role="alert"><c:out value="${error}" /></div>
-    </c:if>
     <form method="post" action="${pageContext.request.contextPath}/Cars" class="mt-3">
     <button type="submit" class="btn btn-danger">Delete</button>
     <div class="table-responsive">

@@ -3,6 +3,8 @@ package org.example.parkinglot.servlets;
 import jakarta.inject.Inject;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
+import jakarta.servlet.annotation.HttpConstraint;
+import jakarta.servlet.annotation.ServletSecurity;
 import jakarta.servlet.http.*;
 import org.example.parkinglot.common.CarDto;
 import org.example.parkinglot.ejb.CarsBean;
@@ -10,6 +12,7 @@ import org.example.parkinglot.ejb.UsersBean;
 import java.io.IOException;
 
 @WebServlet("/EditCar")
+@ServletSecurity(@HttpConstraint(rolesAllowed = "WRITE_CARS"))
 public class EditCar extends HttpServlet {
     @Inject
     private UsersBean usersBean;

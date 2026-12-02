@@ -3,6 +3,13 @@
 <%@ taglib prefix="c" uri="jakarta.tags.core" %>
 <t:pageTamplate pageTitle="Users">
     <h1>Users</h1>
+    <c:if test="${sessionScope.userCreated}">
+        <div class="alert alert-success" role="status">User created successfully.</div>
+        <c:remove var="userCreated" scope="session" />
+    </c:if>
+    <c:if test="${pageContext.request.isUserInRole('WRITE_USERS')}">
+        <a class="btn btn-primary btn-lg" href="${pageContext.request.contextPath}/AddUser">Add User</a>
+    </c:if>
     <div class="table-responsive">
         <table class="table">
             <thead>
